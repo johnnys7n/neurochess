@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 320 80">
+  <title>NeuroChess — Play Maia-2</title>
+  <desc>Pixel Maia floats opposite a knight and rook above a sunset chessboard.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #bot { animation: hover 2s steps(3) infinite alternate }
+      #eyes { transform-origin:22px 22px; animation: blink 5s steps(1) infinite }
+      .spark { animation: twinkle 1.5s steps(3) infinite alternate }
+      #go { animation: point 1.2s steps(2) infinite alternate }
+      @keyframes hover { to { transform: translateY(-3px) } }
+      @keyframes blink { 95% {transform:scaleY(.15)} 98% {transform:none} }
+      @keyframes twinkle { to { opacity:.2 } }
+      @keyframes point { to { transform: translateX(2px) } }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="320" height="80" rx="4"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0f0d2b"/><stop offset=".43" stop-color="#402676"/>
+      <stop offset=".73" stop-color="#bd538b"/><stop offset="1" stop-color="#ffa987"/>
+    </linearGradient>
+    <path id="star" d="M0 -2h1v2h2v1h-2v2H0V1h-2V0h2Z"/>
+    <path id="mountains" d="M0 43h7v-5h5v-4h5v5h5v5h6v4h9v-3h8v-5h6v-4h5v5h4v5h7v4h5v4h9v-4h7v-3h5v4h5v4h7v4h11v-3h6v-4h7v4h7v3h10v3h15v4H0Z"/>
+    <path id="trees" d="M0 45h1v-6h1v-3h1v4h1v4h1v5h2v5h3v-3h1v-5h1v-3h1v4h1v4h2v4h4v2h12v-3h7v-3h3v-4h1v-4h1v4h1v4h2v6h7v-5h2v-6h1v-5h1v6h1v4h2v5h3v-4h1v-4h1v5h2v5h7v-3h1v-3h1v4h3v3h10v-2h4v-4h2v4h2v3h17v-2h10v3h36v5H0Z"/>
+    <!-- Block letters, each on a 7 by 8 grid. -->
+    <path id="N" d="M0 8V0H2V1H3V2H4V3H5V0H7V8H5V6H4V5H3V4H2V8Z"/>
+    <path id="E" d="M0 0H7V2H2V3H6V5H2V6H7V8H0Z"/>
+    <path id="U" d="M0 0H2V6H5V0H7V7H6V8H1V7H0Z"/>
+    <path id="R" fill-rule="evenodd" d="M0 0H6V1H7V4H6V5H5V6H6V7H7V8H4V7H3V6H2V8H0ZM2 2V4H5V2Z"/>
+    <path id="O" fill-rule="evenodd" d="M0 1H1V0H6V1H7V7H6V8H1V7H0ZM2 2V6H5V2Z"/>
+    <path id="C" d="M1 0H6V1H7V3H5V2H2V6H5V5H7V7H6V8H1V7H0V1H1Z"/>
+    <path id="H" d="M0 0H2V3H5V0H7V8H5V5H2V8H0Z"/>
+    <path id="S" d="M1 0H7V2H2V3H6V4H7V7H6V8H0V6H5V5H1V4H0V1H1Z"/>
+    <g id="neuro"><use href="#N"/><use href="#E" x="8"/><use href="#U" x="16"/><use href="#R" x="24"/><use href="#O" x="32"/></g>
+    <g id="chess"><use href="#C" x="40"/><use href="#H" x="48"/><use href="#E" x="56"/><use href="#S" x="64"/><use href="#S" x="72"/></g>
+    <g id="logo"><use href="#neuro"/><use href="#chess"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="320" height="65" fill="url(#sky)"/>
+    <g shape-rendering="crispEdges">
+      <path stroke="#d8ccff" d="M5 10h1M13 20h1M28 7h1M44 10h1M55 18h1M64 8h1M71 19h1M74 9h1M95 15h1M127 8h1M137 15h1M167 10h1M181 15h1M210 6h1M221 12h1M245 10h1M249 17h1M278 13h1M297 8h1M310 20h1M19 28h1"/>
+      <g fill="#b6acff" class="spark"><use href="#star" x="17" y="12"/><use href="#star" x="111" y="11"/><use href="#star" x="232" y="16"/><use href="#star" x="285" y="18"/></g>
+      <g fill="#fff3c3"><use href="#star" x="59" y="24"/><use href="#star" x="155" y="12"/><use href="#star" x="261" y="9"/><use href="#star" x="306" y="13"/></g>
+      <path stroke="#f88dc6" opacity=".55" d="M0 30h26m-20 -2h11M86 47h28M235 46h26m-22 2h11M283 27h32m-27 -2h17"/>
+      <g fill="#563777"><use href="#mountains"/><use href="#mountains" transform="translate(320) scale(-1 1)"/></g>
+      <g fill="#251948"><use href="#trees"/><use href="#trees" transform="translate(320) scale(-1 1)"/></g>
+      <!-- Perspective checkerboard -->
+      <path fill="#110e2c" d="M0 63H320V80H0Z"/>
+      <path fill="#46336e" d="M0 64H320V67H0Z M0 72H320V80H0Z"/>
+      <path fill="#201843" d="M8 64h19l-6 3H1ZM46 64h19l-4 3H41ZM84 64h19l-3 3H80ZM122 64h19l-1 3h-20ZM160 64h19l1 3h-20ZM198 64h19l3 3h-20ZM236 64h19l5 3h-20ZM274 64h19l6 3h-20ZM312 64h8v3h-2ZM0 72h11L0 80ZM32 72h22L42 80H17ZM75 72h21L89 80H65ZM118 72h21L136 80H113ZM160 72h21L184 80H160ZM202 72h22L231 80H207ZM245 72h21L278 80H255ZM288 72h21L320 80H303Z"/>
+      <path fill="#47326b" d="M21 67h20l-9 5H11ZM61 67h19l-5 5H54ZM100 67h20l-2 5H96ZM140 67h20v5h-21ZM180 67h20l2 5h-21ZM220 67h20l5 5h-21ZM260 67h19l9 5h-22ZM299 67h21v5h-11Z"/>
+      <path fill="#0d0928" d="M16 64h40v2H16ZM259 64h54v2h-54Z"/>
+      <g transform="translate(6 10) scale(1.4)">
+        <g id="bot">
+<path fill="#0c0b23" d="M8 10h3V6h4V3h14v3h4v4h3v6h5v11h-5v5h-4v4H12v-4H8v-5H3V16h5z"/>
+<path fill="#8a5bdd" d="M10 11h3V8h4V5h10v3h4v3h3v9H10z"/>
+<path fill="#dca9ff" d="M12 12h2V9h4V6h8v2h-6v3h-4v2h-4zM25 10h4v2h2v3h-2v-2h-4zM20 11h3v4h-3z"/>
+<path fill="#9964ee" d="M5 18h34v8H5zM10 15h24v15h-3v3H13v-3h-3z"/>
+<path fill="#d8b4ff" d="M9 15h26v3H9zM9 17h3v10H9zM5 18h2v6H5zM35 19h2v4h-2z"/>
+<path fill="#241b4b" d="M12 18h20v2h2v7h-3v3H13v-2h-2v-8h1z"/>
+<path fill="#100f2b" d="M13 20h18v7H13z"/>
+<path id="eyes" fill="#77ffdb" d="M15 21h4v5h-4zM25 21h4v5h-4z"/>
+<path fill="#fff" d="M15 31h8v1h-8z"/>
+<path fill="#55d0da" d="M14 35h16v2H14zM17 37h10v1H17z"/>
+<path fill="#83ffdf" d="M4 5h1v2h2v1H5v2H4V8H2V7h2zM38 30h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/>
+<path fill="#eebfff" d="M37 7h2v2h-2zM6 31h2v2H6z"/>
+        </g>
+      </g>
+      <!-- Violet rook and ivory knight -->
+      <g transform="translate(284 27) scale(2)">
+        <path fill="#9664e8" stroke="#15102e" d="M1 2H4V4H6V2H9V4H11V2H14V7H13V8H12V14H13V15H14V18H1V15H2V14H3V8H2V7H1Z"/>
+        <path fill="#d6afff" d="M2 3H3V5H7V3H8V5H12V3H13V6H2ZM4 9H6V13H4ZM3 15H11V16H3Z"/>
+        <path fill="#503678" d="M3 7H12V8H3ZM9 9H11V14H9ZM2 16H13V17H2Z"/>
+      </g>
+      <g transform="translate(254 18) scale(2.5)">
+        <path fill="#ffe1a5" stroke="#17112b" d="M5 1H7V2H10V3H12V5H13V7H14V14H15V17H2V14H3V12H4V11H6V10H8V8H6V9H3V8H1V6H2V5H3V4H4V3H5Z"/>
+        <path fill="#fff7de" d="M2 6H3V5H4V4H5V3H6V5H5V6H4V7H2ZM6 12H8V10H10V12H9V13H5V12ZM3 15H9V16H3Z"/>
+        <path fill="#c38258" d="M8 3H10V4H11V6H12V8H13V13H10V12H11V8H10V6H9V5H8ZM4 8H6V7H4ZM10 15H14V16H10Z"/>
+        <path fill="#27193c" d="M6 5H8V6H7V7H6ZM3 14H14V15H3Z"/>
+      </g>
+      <g transform="translate(69 22) scale(2.3)">
+        <use href="#logo" y="1" stroke="#18132f" stroke-width="1.6"/>
+        <use href="#logo" y="1" fill="#765bac"/>
+        <use href="#neuro" fill="#fff9e7"/><use href="#chess" fill="#7ff9dc"/>
+      </g>
+      <path fill="#14112f" d="M124 48H196V50H198V59H196V61H124V59H122V50H124Z"/>
+      <path id="go" fill="#80fddd" d="M129 52H131V53H133V54H135V55H133V56H131V57H129Z"/>
+    </g>
+    <text x="164" y="57" font-family="Menlo,Consolas,monospace" font-weight="bold" font-size="7" letter-spacing="1" text-anchor="middle" fill="#fff7ed">PLAY MAIA</text>
+  </g>
+</svg>
