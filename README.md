@@ -1,6 +1,6 @@
 # [![NeuroChess • Play Maia](docs/banner.svg)](https://johnnys7n.github.io/neurochess/)
 
-Pixel chess with Maia-2 and a personalized reinforcement learning policy
+*Pixel chess with Maia-2 and a personalized reinforcement learning policy*
 
 **[Play a game](https://johnnys7n.github.io/neurochess/)** · [Python notebook](opening_lab.ipynb) · [How it learns](#how-does-it-learn) · [A short history of RL](#a-short-history-of-rl) · [Run it locally](#run-it-locally)
 
