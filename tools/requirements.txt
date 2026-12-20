@@ -1,0 +1,13 @@
+# Python 3.12, optional PyTorch games and model export.
+torch==2.9.1
+onnx==1.20.1
+onnxruntime==1.32.0
+numpy==2.5.5
+chess==1.11.2
+einops==0.8.2
+gdown==5.2.2
+pandas==3.1.2
+PyYAML==6.0.5
+pyzstd==0.20.1
+requests==2.34.2
+tqdm==4.70.2

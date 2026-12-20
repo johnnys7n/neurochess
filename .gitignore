@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Browser dependencies, local model checkpoints and Finder metadata
+node_modules/
+*.pt
+.DS_Store

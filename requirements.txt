@@ -1,0 +1,4 @@
+# Native inference using the same model as the web game. Tested on Python 3.12.
+chess==1.11.2
+numpy>=2.1,<3
+onnxruntime>=1.21,<2
