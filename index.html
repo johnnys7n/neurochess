@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#100e26" />
+    <title>NeuroChess · Play Maia-2</title>
+    <link rel="icon" href="./brain.svg" />
+  </head>
+  <body>
+    <canvas id="land" aria-hidden="true"></canvas>
+    <header>
+      <div class="nav">
+        <h1><img src="./rival.svg" alt="" />Neuro<span>Chess</span></h1>
+        <nav>
+          <button class="plain" id="help">
+            <i data-lucide="circle-help"></i><span>How to play</span>
+          </button>
+          <button
+            class="plain"
+            id="sound"
+            aria-label="Sound effects"
+            aria-pressed="false"
+            title="Sound effects"
+          >
+            <i data-lucide="volume-x"></i>
+          </button>
+          <a
+            class="plain"
+            href="https://github.com/johnnys7n/neurochess"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub source"
+            title="GitHub source"
+            ><svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 .75a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.15c-3.21.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.11-.75.41-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.3 1.19-3.11-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.19a11.05 11.05 0 0 1 5.76 0c2.2-1.5 3.17-1.19 3.17-1.19.63 1.59.23 2.77.11 3.06.74.81 1.19 1.85 1.19 3.11 0 4.43-2.7 5.4-5.27 5.69.42.36.79 1.06.79 2.13v3.19c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .75Z"
+              /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section id="frame" aria-label="Chessboard">
+        <div id="ranks" class="axis"></div>
+        <div id="files" class="axis"></div>
+        <canvas
+          id="board"
+          width="1152"
+          height="1152"
+          aria-label="Play White. Drag a piece or select its starting and ending squares."
+        ></canvas>
+        <div id="squares" role="group" aria-label="Chess squares"></div>
+      </section>
+      <aside>
+        <section class="card rival">
+          <div class="identity">
+            <img id="robot" src="./rival.svg" alt="" />
+            <div>
+              <div class="eyebrow">Your opponent</div>
+              <h2>Maia-2</h2>
+              <div class="mode" id="mode">Adaptive AI</div>
+            </div>
+          </div>
+          <div class="level">
+            <div class="eyebrow">Difficulty</div>
+            <div id="difficulty">
+              <button data-skill="1">Easy</button
+              ><button data-skill="5" aria-pressed="true">Medium</button
+              ><button data-skill="9">Hard</button>
+            </div>
+          </div>
+        </section>
+        <section class="card turn">
+          <div class="status" aria-live="polite">
+            <span class="dot"></span><strong id="status">Your turn</strong
+            ><button
+              id="history"
+              class="plain"
+              title="Move history"
+              aria-label="Move history"
+            >
+              <i data-lucide="history"></i>
+            </button>
+          </div>
+          <p id="message">You play White. Make the first move.</p>
+          <div class="actions">
+            <button id="hint"><i data-lucide="lightbulb"></i>Hint</button>
+            <button id="resign"><i data-lucide="flag"></i>Resign</button>
+          </div>
+          <button id="restart" class="primary">
+            <i data-lucide="rotate-ccw"></i><span>New game</span>
+          </button>
+        </section>
+        <button class="card inside" id="inside">
+          <i data-lucide="brain-circuit"></i>Inside the AI<i
+            data-lucide="chevron-right"
+          ></i>
+        </button>
+      </aside>
+    </main>
+    <footer>
+      <span id="model">Loading Maia-2…</span><span class="divider">/</span
+      ><span id="record">0 wins · 0 draws · 0 losses</span>
+    </footer>
+    <dialog id="modal" aria-labelledby="title">
+      <div class="heading">
+        <h2 id="title"></h2>
+        <button id="close" class="plain" aria-label="Close">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div id="body"></div>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

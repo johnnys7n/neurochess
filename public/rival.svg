@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 40" shape-rendering="crispEdges">
+<style>@media(prefers-reduced-motion:no-preference){#eyes{transform-origin:22px 22px;animation:blink 5s steps(1) infinite}@keyframes blink{95%{transform:scaleY(.15)}98%{transform:none}}}</style>
+<path fill="#0c0b23" d="M8 10h3V6h4V3h14v3h4v4h3v6h5v11h-5v5h-4v4H12v-4H8v-5H3V16h5z"/>
+<path fill="#8a5bdd" d="M10 11h3V8h4V5h10v3h4v3h3v9H10z"/>
+<path fill="#dca9ff" d="M12 12h2V9h4V6h8v2h-6v3h-4v2h-4zM25 10h4v2h2v3h-2v-2h-4zM20 11h3v4h-3z"/>
+<path fill="#9964ee" d="M5 18h34v8H5zM10 15h24v15h-3v3H13v-3h-3z"/>
+<path fill="#d8b4ff" d="M9 15h26v3H9zM9 17h3v10H9zM5 18h2v6H5zM35 19h2v4h-2z"/>
+<path fill="#241b4b" d="M12 18h20v2h2v7h-3v3H13v-2h-2v-8h1z"/>
+<path fill="#100f2b" d="M13 20h18v7H13z"/>
+<path id="eyes" fill="#77ffdb" d="M15 21h4v5h-4zM25 21h4v5h-4z"/>
+<path fill="#fff" d="M15 31h8v1h-8z"/>
+<path fill="#55d0da" d="M14 35h16v2H14zM17 37h10v1H17z"/>
+<path fill="#83ffdf" d="M4 5h1v2h2v1H5v2H4V8H2V7h2zM38 30h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/>
+<path fill="#eebfff" d="M37 7h2v2h-2zM6 31h2v2H6z"/>
+</svg>
